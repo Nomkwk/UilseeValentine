@@ -1,46 +1,72 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="stylesheet" href="style.css" />
-    <title>Valentine Letter</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Aldrich&family=Pixelify+Sans:wght@400..700&display=swap"
-      rel="stylesheet"
-    />
-    <title>Document</title>
-  </head>
-  <body>
-    <!-- Envelope Screen -->
-    <div id="envelope-container">
-      <img src="envelope.png" alt="Envelope" id="envelope" />
-      <p>♡ Letter for You ♡</p>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vilseegees Valentindaa</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Envelope Screen -->
+  <div id="envelope-container" class="envelope-container">
+    <div class="envelope-wrapper">
+      <img src="envelope.png" alt="Envelope" class="envelope-img" />
+      <p class="envelope-text">♡ Үйлсээгээс захиа ирлээ ♡</p>
     </div>
+  </div>
 
-    <!-- Letter Screen -->
-    <div id="letter-container">
-      <div class="letter-window">
-        <h1 id="letter-title">Will you be my Valentine?</h1>
+  <!-- Letter Screen -->
+  <div id="letter-container" class="letter-container">
+    <div class="letter-window">
+      <h1 id="letter-title" class="letter-title">Миний валентин болох уу?</h1>
 
-        <img src="cat_heart.gif" class="cat" id="letter-cat" />
+      <img src="cat_heart.gif" class="cat-img" id="letter-cat" alt="Cat with heart" />
 
-        <div class="buttons" id="letter-buttons">
-          <img src="yes.png" class="btn yes-btn" alt="Yes" />
+      <!-- Buttons -->
+      <div class="buttons" id="letter-buttons">
+        <button class="btn yes-btn" aria-label="Yes">
+          <img src="yes.png" alt="Yes" />
+        </button>
 
-          <div class="no-wrapper">
-            <img src="no.png" class="btn no-btn" alt="No" />
+        <div class="no-wrapper">
+          <button class="btn no-btn" aria-label="No">
+            <img src="no.png" alt="No" />
+          </button>
+        </div>
+      </div>
+
+      <!-- Gallery -->
+      <div id="gallery" class="gallery">
+        <div class="gallery-wrapper">
+          <div class="slides" id="slides">
+            <img src="IMG_2452.JPG" alt="Memory 1" />
+            <img src="IMG_2454.JPG" alt="Memory 2" />
+            <img src="IMG_2455.JPG" alt="Memory 3" />
+            <img src="IMG_2456.JPG" alt="Memory 4" />
+            <img src="IMG_2457.JPG" alt="Memory 5" />
           </div>
         </div>
-
-        <p id="final-text" class="final-text" style="display: none">
-          <strong>Valentine Date:</strong> Meow Restaurant at 7pm. Dress fancy!
-        </p>
+        
+        <!-- Gallery Indicators -->
+        <div class="gallery-indicators" id="indicators"></div>
       </div>
+
+      <!-- Final Text -->
+      <p id="final-text" class="final-text">
+        Зөндөө мундаг хайр жүү
+      </p>
     </div>
-    <script src="script.js"></script>
-  </body>
+  </div>
+
+  <!-- Audio -->
+  <audio id="bg-music" src="Stephen Sanchez - Until I Found You (Lyrics).mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
 </html>
